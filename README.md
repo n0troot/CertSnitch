@@ -6,7 +6,7 @@ Uses raw .NET `DirectoryServices` so it blends in with normal application traffi
 
 ## Usage
 
-Set your domain variable, then paste the lines one by one into any PowerShell session:
+Set your domain variable, then paste either ldap/ldaps .txt contents to the PowerShell session:
 
 ```powershell
 $Domain = "corp.local"
