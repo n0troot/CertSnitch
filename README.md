@@ -14,9 +14,9 @@ Uses raw .NET `DirectoryServices` so it blends in with normal application traffi
 $Domain = "corp.local"
 ```
 
-**CertSnitch.txt** - plain LDAP (port 389)
+**CertSnitch.ps1** - plain LDAP (port 389)
 
-**CertSnitch-Ldaps.txt** - LDAPS (port 636), bypasses self-signed cert validation
+**CertSnitch-Ldaps.ps1** - LDAPS (port 636), bypasses self-signed cert validation
 
 3. Run the `certipy parse` command printed by the script:
 
